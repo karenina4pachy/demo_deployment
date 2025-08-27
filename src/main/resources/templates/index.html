@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Summenrechner</title>
+</head>
+<body>
+<h1>Zwei Zahlen addieren</h1>
+
+<form action="/sum" method="post">
+    <input type="number" name="a" placeholder="Erste Zahl" required>
+    <input type="number" name="b" placeholder="Zweite Zahl" required>
+    <button type="submit">Berechnen</button>
+</form>
+
+<div th:if="${result != null}">
+    <h2>Ergebnis: <span th:text="${result}"></span></h2>
+</div>
+</body>
+</html>
